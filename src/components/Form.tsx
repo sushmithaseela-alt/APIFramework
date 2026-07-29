@@ -22,7 +22,7 @@ export default function Form() {
         <label>
           <input
             type="text"
-            name="item"
+            name="it"
             value={inputValue}
             onChange={(e) => setInputValue(e.target.value)}
             placeholder="Enter item"
@@ -34,7 +34,7 @@ export default function Form() {
       </form>
       <ul data-testId="items-list">
         {items.map((item, index) => (
-          <li key={index} data-testId="item">
+          <li key={index} testId="item">
             {item}
           </li>
         ))}
