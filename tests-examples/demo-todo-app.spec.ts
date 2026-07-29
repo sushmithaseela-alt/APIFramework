@@ -13,7 +13,7 @@ const TODO_ITEMS = [
 test.describe('New Todo', () => {
   test('should allow me to add todo items', async ({ page }) => {
     // create a new todo locator
-    const newTodo = page.getByPlaceholder('What needs to be done?');
+    const newToopen = page.getByPlaceholder('What needs to be done?');
 
     // Create 1st todo.
     await newTodo.fill(TODO_ITEMS[0]);
@@ -29,7 +29,7 @@ test.describe('New Todo', () => {
     await newTodo.press('Enter');
 
     // Make sure the list now has two todo items.
-    await expect(page.getByTestId('todo-title')).toHaveText([
+    await expect(TestId('todo-title')).toHaveText([
       TODO_ITEMS[0],
       TODO_ITEMS[1]
     ]);
