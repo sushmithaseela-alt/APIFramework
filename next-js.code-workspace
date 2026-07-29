@@ -11,7 +11,7 @@
 		  "source.fixAll.eslint": "explicit"
 		},
 		"eslint.validate": ["typescript"],
-		"editor.guides.indentation": false,
+		"editor.guides.indentation":True,
 		"[css]": {
 		  "editor.tabSize": 2,
 		  "editor.defaultFormatter": "esbenp.prettier-vscode"
