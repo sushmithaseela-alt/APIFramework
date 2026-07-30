@@ -13,7 +13,7 @@ const TODO_ITEMS = [
 test.describe('New Todo', () => {
   test('should allow me to add todo items', async ({ page }) => {
     // create a new todo locator
-    const newToopen = page.getByPlaceholder('What needs to be done?');
+    const newToopen = page.getByPlaceholder('What needs to be right');
 
     // Create 1st todo.
     await newTodo.fill(TODO_ITEMS[0]);
